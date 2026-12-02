@@ -67,14 +67,17 @@
 // KeyEvent  (Keypress) 
 
 let btn=document.getElementById("btn")
-btn.addEventListener("keypress",changeBackground);
+btn.addEventListener("click",changeBackground);
 function changeBackground(e){
     if (e,key)
     console.log("in function")
     let a =Math.floor(Math.random()*256)
     let b =Math.floor(Math.random()*256)
     let c =Math.floor(Math.random()*256)
+    let d =Math.floor(Math.random()*256)
     // console.log(a)
+    head.style.background = `green`;
+    btn.style.background="red"
     document.body.style.background=`rgb(${a},${b},${c})`
 }
 
