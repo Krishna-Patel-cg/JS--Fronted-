@@ -1,0 +1,29 @@
+form{
+    position: relative;
+    gap: 2vw;
+    border: solid;
+    width: 20vw;
+    height: 15vw;
+}
+#int{
+    width: 15vw;
+    position: relative;
+    top: 2vw;
+    left: 2vw;
+    
+}
+#pass{
+    margin-top: 2vw;
+    width: 15vw;
+    position: relative;
+    top: 2vw;
+    left: 2vw;
+}
+#btn{
+    display: flex;
+    position: relative;
+    bottom: 3vw;
+    left: 5vw;
+    /* margin: auto; */
+    margin-top: 6vw;
+}
