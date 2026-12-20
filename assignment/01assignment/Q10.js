@@ -21,7 +21,7 @@ form.addEventListener("submit", function (k) {
     btn.innerText = "Remove";
     let p=document.getElementsByTagName("h4")
     console.log(p)
-    let text=p[0].innerHTML
+    // let text=p[0].innerHTML
     // console.log(text)
     btn.addEventListener("click", function () {
         li.remove();
